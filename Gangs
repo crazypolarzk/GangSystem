@@ -27,7 +27,7 @@ local Gangs = {
         },
     },
 
-    [1083945842] = {
+    [desativada] = {
         Nome = "Berserk",
         RankMinimo = 1,
 
