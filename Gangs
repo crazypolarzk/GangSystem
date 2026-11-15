@@ -80,7 +80,7 @@ local Gangs = {
     },
 
 
-    [33817647] = {
+    [Desativada] = {
         Nome = "Os Hashiras",
         RankMinimo = 1,
 
