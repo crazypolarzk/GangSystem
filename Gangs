@@ -27,7 +27,7 @@ local Gangs = {
         },
     },
 
-    [] = {
+    [885823496] = {
         Nome = "Berserk",
         RankMinimo = 1,
 
@@ -53,7 +53,7 @@ local Gangs = {
         },
     },
 
-    [] = {
+    [5059843] = {
         Nome = "Goats",
         RankMinimo = 1,
 
