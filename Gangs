@@ -80,7 +80,7 @@ local Gangs = {
     },
 
 
-    [] = {
+    [399821548] = {
         Nome = "Os Hashiras",
         RankMinimo = 1,
 
