@@ -1,6 +1,6 @@
 local Gangs = {
     [33803150] = {
-        Nome = "Tokyo Manji Gang",
+        Nome = "Yamaguchi Gumi",
         RankMinimo = 1,
 
         Itens = {
