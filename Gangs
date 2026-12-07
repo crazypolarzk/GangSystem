@@ -27,7 +27,7 @@ local Gangs = {
         },
     },
 
-    [desativada] = {
+    [] = {
         Nome = "Berserk",
         RankMinimo = 1,
 
@@ -53,7 +53,7 @@ local Gangs = {
         },
     },
 
-    [299465372] = {
+    [] = {
         Nome = "Goats",
         RankMinimo = 1,
 
@@ -80,7 +80,7 @@ local Gangs = {
     },
 
 
-    [Desativada] = {
+    [] = {
         Nome = "Os Hashiras",
         RankMinimo = 1,
 
