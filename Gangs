@@ -1,89 +1,112 @@
-{
-  "33803150": {
-    "Name": "Tokyo Manji Gang",
-    "Health": 50000,
-    "Itens": [{"Nome": "Toman"}, {"Nome": "Raio"}, {"Nome": "Kokusen", "Buffs": {"Range" : 1.3, "Strength": 1.2, "HitboxTime": 1.5}}, {"Nome": "ChuteDeFogo"}, {"Nome": "Rasteira"}],
-    "Colors": {
-      "Nome": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
-      "Patente": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
-      "Team": { "Texto": [0, 0, 0], "Borda": [255, 255, 0] }
-    }
-  },
+local Gangs = {
+    [33803150] = {
+        Nome = "Yamaguchi Gumi",
+        RankMinimo = 1,
 
-  "33284171": {
-    "Name": "Luas Superiores",
-    "Health": 50000,
-    "Itens": [{"Nome": "PisaoLuas"}, {"Nome": "ChuteDeFogo"}],
-    "Colors": {
-      "Nome": { "Texto": [0, 0, 0], "Borda": [85, 0, 0] },
-      "Patente": { "Texto": [0, 0, 0], "Borda": [85, 0, 0] },
-      "Team": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] }
-    }
-  },
+        Itens = {
+            Soco = 1,
+            Chute = 1,
+            Kokusen = 1,
+        },
 
-  "35898106": {
-    "Name": "Ying Yang",
-    "Health": 10000,
-    "Itens": [{"Nome": "Kokusen"}, {"Nome": "ChuteDeFogo"}, {"Nome": "Rasteira"}],
-    "Colors": {
-      "Nome": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
-      "Patente": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] },
-      "Team": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] }
-    }
-  },
+        Cor = {
+            Nome = {
+                Letra = {255, 255, 255},
+                Borda = {0, 0, 0},
+            },
 
-  "755862819": {
-    "Name": "[R.C.R] Resistência Vermelha",
-    "Health": 1000,
-    "Itens": [{"Nome": "Kokusen"}, {"Nome": "ChuteDeFogo"}, {"Nome": "Rasteira"}, {"Nome": "Raio"}],
-    "Colors": {
-      "Nome": { "Texto": [81, 6, 6], "Borda": [176, 157, 48] },
-      "Patente": { "Texto": [81, 6, 6], "Borda": [176, 157, 48] },
-      "Team": { "Texto": [54, 83, 43], "Borda": [81, 6, 6] }
-    }
-  },
+            Patente = {
+                Letra = {255, 255, 255},
+                Borda = {0, 0, 0},
+            },
 
-  "40822430": {
-    "Name": "Phenix god",
-    "Health": 750,
-    "Itens": [{"Nome": "Soco"}],
-    "Colors": {
-      "Nome": { "Texto": [255, 255, 0], "Borda": [0, 0, 0] },
-      "Patente": { "Texto": [255, 255, 35], "Borda": [255, 255, 0] },
-      "Team": { "Texto": [255, 215, 0], "Borda": [0, 0, 0] }
-    }
-  },
+            Team = {
+                Letra = {255, 190, 45},
+                Borda = {0, 0, 0},
+            },
+        },
+    },
 
-  "837651105": {
-    "Name": "Eternal Dinasty",
-    "Health": 1000,
-    "Itens": [{"Nome": "Kokusen"}, {"Nome": "ChuteDeFogo"}, {"Nome": "Rasteira"}],
-    "Colors": {
-      "Nome": { "Texto": [255, 255, 255], "Borda": [102, 255, 94] },
-      "Patente": { "Texto": [255, 255, 255], "Borda": [102, 255, 94] },
-      "Team": { "Texto": [255, 255, 255], "Borda": [102, 255, 94] }
-    }
-  },
-  
-  "34271955": {
-    "Name": "Os Betinhas",
-    "Health": 50000,
-    "Itens": [{"Nome": "CorteCircula", "Buffs": {"Range" : 1.3, "Hit": 4}}, {"Nome": "Raio"}, {"Nome": "ChuteDeFogo"}, {"Nome": "Rasteira"}],
-    "Colors": {
-      "Nome": { "Texto": [0, 0, 0], "Borda": [107, 49, 53] },
-      "Patente": { "Texto": [0, 0, 0], "Borda": [107, 49, 53] },
-      "Team": { "Texto": [0, 0, 0], "Borda": [107, 49, 53] }
-    }
-  },
+    [885823496] = {
+        Nome = "Berserk",
+        RankMinimo = 1,
 
-   "35283892": {
-    "Name": "Hashiras",
-    "Health": 1000,
-    "Itens": [{"Nome": "CorteCircula"}],
-    "Colors": {
-      "Nome": { "Texto": [0, 0, 0], "Borda": [33, 52, 255] },
-      "Patente": { "Texto": [0, 0, 0], "Borda": [33, 52, 255] },
-      "Team": { "Texto": [0, 0, 0], "Borda": [255, 255, 255] }
-    }
-  }
+        Itens = {
+            Kokusen = 1,
+        },
+
+        Cor = {
+            Nome = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+
+            Patente = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+
+            Team = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+        },
+    },
+
+    [5059843] = {
+        Nome = "Goats",
+        RankMinimo = 1,
+
+        Itens = {
+            Kokusen = 1,
+        },
+
+        Cor = {
+            Nome = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+
+            Patente = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+
+            Team = {
+                Letra = {249, 247, 252},
+                Borda = {35, 35, 35},
+            },
+        },
+    },
+
+
+    [399821548] = {
+        Nome = "Os Hashiras",
+        RankMinimo = 1,
+
+        Itens = {
+            Soco = 1,
+            Chute = 1,
+            Kokusen = 1,
+        },
+
+        Cor = {
+            Nome = {
+                Letra = {255, 255, 255},
+                Borda = {0, 0, 0},
+            },
+
+            Patente = {
+                Letra = {255, 255, 255},
+                Borda = {0, 0, 0},
+            },
+
+            Team = {
+                Letra = {255, 190, 45},
+                Borda = {0, 0, 0},
+            },
+        },
+    },
 }
+
+return Gangs
